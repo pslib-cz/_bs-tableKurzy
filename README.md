@@ -142,7 +142,7 @@ V souboru `index.html` najdete připravený startovací kód s:
 - `.caption-top` - umístí caption nad tabulku
 - Přidejte padding, velikost písma a barvu pro lepší vzhled
 
-## 💡 Tipy a postupy
+## Tipy a postupy
 
 ### 1. Colgroup pro lepší strukturu
 Před `<thead>` přidejte:
