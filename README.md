@@ -2,8 +2,6 @@
 
 Cvičení zaměřené na tvorbu sémantických HTML tabulek s využitím Bootstrap 5 frameworku.
 
-[Hotový web - live preview](https://shiny-bassoon-7ep1ozk.pages.github.io/done.html).
-
 ## Cíl cvičení
 
 Vytvořit komplexní tabulku s registrací do kurzů, která bude obsahovat:
